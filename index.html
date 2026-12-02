@@ -1,0 +1,577 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AMARAV – Associação de Moradores do Residencial Atlântica Ville | Vitória (ES)</title>
+  <meta name="description" content="A AMARAV representa os moradores do Residencial Atlântica Ville, em Vitória (ES). Conheça a associação, acesse documentos, acompanhe as assembleias e participe.">
+  <meta name="theme-color" content="#1F4A36">
+  <link rel="canonical" href="https://[[DOMINIO]]/">
+
+  <!-- Open Graph / Twitter: imagem 1200×630 pendente ([[OG_IMAGEM]]) -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="AMARAV">
+  <meta property="og:title" content="AMARAV – Associação de Moradores do Residencial Atlântica Ville">
+  <meta property="og:description" content="Informação, transparência e participação para quem vive no Residencial Atlântica Ville.">
+  <meta property="og:url" content="https://[[DOMINIO]]/">
+  <meta property="og:image" content="https://[[DOMINIO]]/assets/img/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+
+  <!-- Preload só das duas fontes usadas acima da dobra -->
+  <link rel="preload" href="assets/fonts/publicsans-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/archivo-800.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/main.css">
+
+  <!-- Aplica o tamanho de fonte salvo antes da pintura (evita "pulo" de layout) -->
+  <script>
+    try { var fs = localStorage.getItem("amarav-fs"); if (fs) document.documentElement.dataset.fs = fs; } catch (e) {}
+    document.documentElement.classList.add("js");
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "NGO",
+    "name": "AMARAV – Associação de Moradores e Amigos do Residencial Atlântica Ville",
+    "alternateName": "AMARAV",
+    "taxID": "51.076.186/0001-01",
+    "foundingDate": "2023-06-16",
+    "url": "https://[[DOMINIO]]/",
+    "logo": "https://[[DOMINIO]]/assets/img/logo.svg",
+    "email": "[[EMAIL]]",
+    "telephone": "[[WHATSAPP]]",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "[[ENDERECO_COMPLETO]]",
+      "addressLocality": "Vitória",
+      "addressRegion": "ES",
+      "postalCode": "[[CEP]]",
+      "addressCountry": "BR"
+    },
+    "sameAs": ["[[INSTAGRAM]]"]
+  }
+  </script>
+
+  <script src="content/data.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+
+<!-- ===== Sprite de ícones (conjunto único: Lucide, estilo traço, licença ISC) ===== -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-file-text" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8M16 13H8M16 17H8"/></symbol>
+    <symbol id="i-clipboard-list" viewBox="0 0 24 24"><rect width="8" height="4" x="8" y="2" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M12 11h4M12 16h4M8 11h.01M8 16h.01"/></symbol>
+    <symbol id="i-receipt" viewBox="0 0 24 24"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"/><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8"/><path d="M12 17.5v-11"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+    <symbol id="i-id-card" viewBox="0 0 24 24"><rect width="20" height="14" x="2" y="5" rx="2"/><circle cx="8" cy="12" r="2"/><path d="M14 10h4M14 14h4M5 17a3 3 0 0 1 6 0"/></symbol>
+    <symbol id="i-shield-check" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+    <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></symbol>
+    <symbol id="i-megaphone" viewBox="0 0 24 24"><path d="m3 11 18-5v12L3 14v-3z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="M3 22h18M6 18v-7M10 18v-7M14 18v-7M18 18v-7"/><path d="M12 2 20 7H4z"/></symbol>
+    <symbol id="i-message" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+    <symbol id="i-map-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5M12 15V3"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M15 3h6v6M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="m5 12 7-7 7 7M12 19V5"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4 12 14.01l-3-3"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4M12 16h.01"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></symbol>
+    <symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></symbol>
+    <symbol id="i-image" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.09-3.09a2 2 0 0 0-2.82 0L6 21"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect width="14" height="14" x="8" y="8" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><rect width="20" height="20" x="2" y="2" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37zM17.5 6.5h.01"/></symbol>
+    <symbol id="i-loader" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-6.22-8.56"/></symbol>
+    <!-- Logo provisório [[LOGO]]: telhado amarelo-ipê sobre "A", em bloco verde-mata -->
+    <symbol id="logo-mark" viewBox="0 0 40 40"><rect width="40" height="40" rx="6" fill="#1F4A36"/><path d="M8 17 20 8l12 9" fill="none" stroke="#F4C430" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M13.5 32 20 17l6.5 15M15.9 26.5h8.2" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </defs>
+</svg>
+
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+<div class="review-banner" data-review-only role="note">
+  <svg class="icon" aria-hidden="true"><use href="#i-info"/></svg>
+  <span><strong>Modo revisão:</strong> itens marcados com <span class="tag tag--review">revisar</span> ou <span class="tag tag--pending">pendente</span> aguardam confirmação da diretoria.</span>
+</div>
+
+<!-- ======================== BARRA SUPERIOR (dados oficiais + acessibilidade) ======================== -->
+<div class="topbar">
+  <div class="container topbar__inner">
+    <p class="topbar__id"><span class="status-dot" aria-hidden="true"></span>CNPJ 51.076.186/0001-01 <span class="topbar__sep" aria-hidden="true">·</span> <span class="topbar__more">Associação ativa desde 16/06/2023</span></p>
+    <div class="fontsize" role="group" aria-label="Tamanho do texto">
+      <span class="fontsize__label" aria-hidden="true">Texto</span>
+      <button class="fontsize__btn" type="button" data-fs-step="-1" aria-label="Diminuir o texto">A−</button>
+      <button class="fontsize__btn fontsize__btn--lg" type="button" data-fs-step="1" aria-label="Aumentar o texto">A+</button>
+    </div>
+  </div>
+</div>
+
+<!-- ======================== HEADER ======================== -->
+<header class="site-header" data-header>
+  <div class="container site-header__inner">
+    <a class="brand" href="#inicio" aria-label="AMARAV, ir para o início">
+      <svg class="brand__mark" width="40" height="40" aria-hidden="true"><use href="#logo-mark"/></svg>
+      <span class="brand__text">
+        <span class="brand__name">AMARAV</span>
+        <span class="brand__sub">Residencial Atlântica Ville</span>
+      </span>
+    </a>
+
+    <nav class="nav" aria-label="Principais seções">
+      <ul class="nav__list" data-nav-list>
+        <li><a class="nav__link" href="#quem-somos">Quem somos</a></li>
+        <li><a class="nav__link" href="#transparencia">Transparência</a></li>
+        <li><a class="nav__link" href="#agenda">Agenda</a></li>
+        <li><a class="nav__link" href="#guia">Guia do morador</a></li>
+        <li><a class="nav__link" href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+
+    <div class="site-header__tools">
+      <a class="btn btn--accent btn--sm site-header__cta" href="#participar">Associe-se</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" data-menu-open>
+        <svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg>
+        <span class="menu-toggle__label">Menu</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- Menu mobile (gaveta). Os itens são copiados do índice lateral pelo JS. -->
+<div class="mobile-menu" id="mobile-menu" role="dialog" aria-modal="true" aria-label="Menu" hidden data-menu>
+  <div class="mobile-menu__backdrop" data-menu-close></div>
+  <div class="mobile-menu__panel">
+    <div class="mobile-menu__head">
+      <span class="mobile-menu__title">Nesta página</span>
+      <button class="icon-btn" type="button" aria-label="Fechar menu" data-menu-close>
+        <svg class="icon" aria-hidden="true"><use href="#i-x"/></svg>
+      </button>
+    </div>
+    <ol class="mobile-menu__list" data-mobile-list></ol>
+    <a class="btn btn--accent btn--block" href="#participar" data-menu-link>Associe-se</a>
+  </div>
+</div>
+
+<main id="conteudo" tabindex="-1">
+
+  <!-- ======================== HERO + FICHA DA ASSOCIAÇÃO ======================== -->
+  <section class="hero" id="inicio" aria-labelledby="hero-title">
+    <div class="container hero__grid">
+      <div class="hero__content">
+        <p class="hero__kicker">Associação de Moradores e Amigos do Residencial Atlântica Ville</p>
+        <h1 class="hero__title" id="hero-title">Cuidar de onde a gente vive é mais fácil <span class="hl">junto</span>.</h1>
+        <p class="hero__lead">A AMARAV representa a comunidade, presta contas com transparência e abre espaço para você participar das decisões do residencial.</p>
+        <div class="hero__actions">
+          <a class="btn btn--accent btn--lg" href="#participar">
+            Associe-se
+            <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg>
+          </a>
+          <a class="btn btn--ghost-light btn--lg" href="#transparencia">Conheça a transparência</a>
+        </div>
+      </div>
+
+      <!-- Ficha da associação = faixa de confiança: só dados verificáveis -->
+      <aside class="ficha" aria-labelledby="ficha-title">
+        <div class="ficha__head">
+          <svg class="icon" aria-hidden="true"><use href="#i-id-card"/></svg>
+          <h2 class="ficha__title" id="ficha-title">Ficha da associação</h2>
+        </div>
+        <dl class="ficha__list">
+          <div class="ficha__row"><dt>CNPJ</dt><dd><span class="ficha__mono">51.076.186/0001-01</span>
+            <button class="ficha__copy" type="button" data-copy="51076186000101" aria-label="Copiar CNPJ"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-copy"/></svg>Copiar</button></dd></div>
+          <div class="ficha__row"><dt>Situação cadastral</dt><dd><span class="badge-ok"><span class="status-dot" aria-hidden="true"></span>Ativa</span></dd></div>
+          <div class="ficha__row"><dt>Fundação</dt><dd>16 de junho de 2023</dd></div>
+          <div class="ficha__row"><dt>Tempo de atuação</dt><dd data-years>Desde 2023</dd></div>
+          <div class="ficha__row"><dt>Sede</dt><dd>Vitória (ES)</dd></div>
+          <div class="ficha__row"><dt>Natureza</dt><dd>Associação sem fins lucrativos</dd></div>
+        </dl>
+        <p class="ficha__feedback" role="status" aria-live="polite" data-copy-feedback></p>
+        <a class="ficha__link" href="https://solucoes.receita.fazenda.gov.br/servicos/cnpjreva/cnpjreva_solicitacao.asp" target="_blank" rel="noopener noreferrer">
+          Conferir na Receita Federal
+          <svg class="icon icon--sm" aria-hidden="true"><use href="#i-external"/></svg>
+          <span class="sr-only">(abre em nova aba)</span>
+        </a>
+      </aside>
+    </div>
+  </section>
+
+  <div class="container layout">
+
+    <!-- Índice lateral (desktop). Também alimenta o menu mobile. -->
+    <nav class="index" aria-label="Índice da página">
+      <p class="index__title">Nesta página</p>
+      <ol class="index__list" data-index>
+        <li><a href="#quem-somos"><span class="index__num">01</span><span class="index__label">Quem somos</span></a></li>
+        <li><a href="#o-que-fazemos"><span class="index__num">02</span><span class="index__label">O que fazemos</span></a></li>
+        <li><a href="#transparencia"><span class="index__num">03</span><span class="index__label">Transparência</span></a></li>
+        <li><a href="#diretoria"><span class="index__num">04</span><span class="index__label">Diretoria</span></a></li>
+        <li><a href="#agenda"><span class="index__num">05</span><span class="index__label">Agenda e avisos</span></a></li>
+        <li><a href="#participar"><span class="index__num">06</span><span class="index__label">Como participar</span></a></li>
+        <li><a href="#guia"><span class="index__num">07</span><span class="index__label">Guia do morador</span></a></li>
+        <li><a href="#faq"><span class="index__num">08</span><span class="index__label">Perguntas frequentes</span></a></li>
+        <li><a href="#contato"><span class="index__num">09</span><span class="index__label">Contato</span></a></li>
+      </ol>
+    </nav>
+
+    <div class="content">
+
+      <!-- ======================== 01 QUEM SOMOS ======================== -->
+      <section class="chapter" id="quem-somos" aria-labelledby="quem-somos-title">
+        <header class="chapter__head reveal">
+          <span class="chapter__num" aria-hidden="true">01</span>
+          <div>
+            <p class="eyebrow">Quem somos</p>
+            <h2 class="chapter__title" id="quem-somos-title">Vizinhos que se organizaram para cuidar do residencial</h2>
+          </div>
+        </header>
+        <div class="prose-lg reveal">
+          <p>A AMARAV nasceu em 16 de junho de 2023, quando moradores e amigos do Residencial Atlântica Ville decidiram dar voz organizada à comunidade. <span class="tag tag--pending" data-review-only>[[HISTORIA]]</span></p>
+          <p>Somos uma associação sem fins lucrativos, com CNPJ, estatuto e decisões tomadas em assembleia. Aqui, quem decide é quem participa.</p>
+        </div>
+        <dl class="deflist reveal">
+          <div class="deflist__row">
+            <dt>Missão <span class="tag tag--review" data-review-only>revisar</span></dt>
+            <dd>Reunir moradores e amigos do Atlântica Ville para cuidar, juntos, do lugar onde vivemos, com diálogo, transparência e participação.</dd>
+          </div>
+          <div class="deflist__row">
+            <dt>Visão <span class="tag tag--review" data-review-only>revisar</span></dt>
+            <dd>Ser uma associação organizada, aberta e respeitada pela comunidade e pelo poder público.</dd>
+          </div>
+          <div class="deflist__row">
+            <dt>Valores <span class="tag tag--review" data-review-only>revisar</span></dt>
+            <dd>Transparência, participação, respeito às diferenças e responsabilidade com o dinheiro e o tempo de cada um.</dd>
+          </div>
+        </dl>
+      </section>
+
+      <!-- ======================== 02 O QUE FAZEMOS ======================== -->
+      <section class="chapter" id="o-que-fazemos" aria-labelledby="fazemos-title">
+        <header class="chapter__head reveal">
+          <span class="chapter__num" aria-hidden="true">02</span>
+          <div>
+            <p class="eyebrow">O que fazemos</p>
+            <h2 class="chapter__title" id="fazemos-title">Nossas frentes de atuação</h2>
+            <p class="chapter__lead">Tudo parte de uma pergunta simples: o que deixa a vida no residencial melhor? <span class="tag tag--review" data-review-only>revisar com a diretoria</span></p>
+          </div>
+        </header>
+        <ul class="rows">
+          <li class="row reveal">
+            <svg class="row__icon" aria-hidden="true"><use href="#i-users"/></svg>
+            <h3 class="row__title">Representação dos moradores</h3>
+            <p class="row__text">Levamos as demandas da comunidade a quem pode resolvê-las, falando em nome de todos.</p>
+          </li>
+          <li class="row reveal">
+            <svg class="row__icon" aria-hidden="true"><use href="#i-wrench"/></svg>
+            <h3 class="row__title">Zeladoria e melhorias</h3>
+            <p class="row__text">Acompanhamos problemas de iluminação, calçadas, limpeza e áreas de uso comum do entorno.</p>
+          </li>
+          <li class="row reveal">
+            <svg class="row__icon" aria-hidden="true"><use href="#i-shield-check"/></svg>
+            <h3 class="row__title">Segurança e convivência</h3>
+            <p class="row__text">Estimulamos boas práticas de segurança e a convivência respeitosa entre vizinhos.</p>
+          </li>
+          <li class="row reveal">
+            <svg class="row__icon" aria-hidden="true"><use href="#i-megaphone"/></svg>
+            <h3 class="row__title">Comunicação e eventos</h3>
+            <p class="row__text">Mantemos todos informados e criamos momentos de encontro entre os moradores.</p>
+          </li>
+          <li class="row reveal">
+            <svg class="row__icon" aria-hidden="true"><use href="#i-landmark"/></svg>
+            <h3 class="row__title">Relação com o poder público</h3>
+            <p class="row__text">Dialogamos com prefeitura, órgãos e concessionárias para encaminhar pedidos da comunidade.</p>
+          </li>
+        </ul>
+      </section>
+
+      <!-- ======================== 03 TRANSPARÊNCIA ======================== -->
+      <section class="chapter" id="transparencia" aria-labelledby="transparencia-title">
+        <header class="chapter__head reveal">
+          <span class="chapter__num" aria-hidden="true">03</span>
+          <div>
+            <p class="eyebrow">Transparência</p>
+            <h2 class="chapter__title" id="transparencia-title">Tudo às claras, em um só lugar</h2>
+            <p class="chapter__lead">Os documentos oficiais da associação. Qualquer pessoa pode consultar.</p>
+          </div>
+        </header>
+
+        <ul class="docs" data-docs aria-busy="true">
+          <li class="doc doc--skeleton" aria-hidden="true"><span class="sk sk--icon"></span><span class="sk sk--line"></span><span class="sk sk--line sk--short"></span></li>
+          <li class="doc doc--skeleton" aria-hidden="true"><span class="sk sk--icon"></span><span class="sk sk--line"></span><span class="sk sk--line sk--short"></span></li>
+          <li class="doc doc--skeleton" aria-hidden="true"><span class="sk sk--icon"></span><span class="sk sk--line"></span><span class="sk sk--line sk--short"></span></li>
+        </ul>
+
+        <aside class="verify reveal" aria-labelledby="verify-title">
+          <div class="verify__head">
+            <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+            <h3 class="verify__title" id="verify-title">Como verificar nossa legitimidade</h3>
+          </div>
+          <p>Você não precisa confiar só no que está escrito aqui. Qualquer pessoa pode confirmar os dados da AMARAV no site oficial da Receita Federal:</p>
+          <ol class="verify__steps">
+            <li>Acesse a página <em>Emissão de Comprovante de Inscrição e de Situação Cadastral</em>.</li>
+            <li>Digite o CNPJ <strong class="nowrap">51.076.186/0001-01</strong>.</li>
+            <li>Confira o nome, a data de abertura (16/06/2023) e a situação cadastral.</li>
+          </ol>
+          <a class="btn btn--primary" href="https://solucoes.receita.fazenda.gov.br/servicos/cnpjreva/cnpjreva_solicitacao.asp" target="_blank" rel="noopener noreferrer">
+            Consultar CNPJ na Receita Federal
+            <svg class="icon icon--sm" aria-hidden="true"><use href="#i-external"/></svg>
+            <span class="sr-only">(abre em nova aba)</span>
+          </a>
+        </aside>
+      </section>
+
+      <!-- ======================== 04 DIRETORIA ======================== -->
+      <section class="chapter" id="diretoria" aria-labelledby="diretoria-title">
+        <header class="chapter__head reveal">
+          <span class="chapter__num" aria-hidden="true">04</span>
+          <div>
+            <p class="eyebrow">Diretoria</p>
+            <h2 class="chapter__title" id="diretoria-title">Quem está à frente da associação</h2>
+            <p class="chapter__lead" data-mandato>Pessoas eleitas em assembleia para coordenar o trabalho da AMARAV.</p>
+          </div>
+        </header>
+        <div data-board aria-live="polite"></div>
+      </section>
+
+      <!-- ======================== 05 AGENDA E AVISOS ======================== -->
+      <section class="chapter" id="agenda" aria-labelledby="agenda-title">
+        <header class="chapter__head reveal">
+          <span class="chapter__num" aria-hidden="true">05</span>
+          <div>
+            <p class="eyebrow">Agenda e avisos</p>
+            <h2 class="chapter__title" id="agenda-title">Fique por dentro</h2>
+          </div>
+        </header>
+        <div class="agenda">
+          <div data-assembly></div>
+          <div>
+            <h3 class="subhead">Comunicados recentes</h3>
+            <div data-notices></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ======================== 06 COMO PARTICIPAR ======================== -->
+      <section class="chapter chapter--panel" id="participar" aria-labelledby="participar-title">
+        <header class="chapter__head reveal">
+          <span class="chapter__num" aria-hidden="true">06</span>
+          <div>
+            <p class="eyebrow eyebrow--on-dark">Como participar</p>
+            <h2 class="chapter__title" id="participar-title">Em 4 passos você faz parte</h2>
+          </div>
+        </header>
+
+        <ol class="steps">
+          <li class="step reveal"><span class="step__n" aria-hidden="true">1</span><h3 class="step__title">Conheça</h3><p>Leia o estatuto e veja como a associação funciona.</p></li>
+          <li class="step reveal"><span class="step__n" aria-hidden="true">2</span><h3 class="step__title">Associe-se</h3><p>Preencha o formulário. Leva poucos minutos.</p></li>
+          <li class="step reveal"><span class="step__n" aria-hidden="true">3</span><h3 class="step__title">Participe</h3><p>Vá às assembleias, dê sua opinião e vote.</p></li>
+          <li class="step reveal"><span class="step__n" aria-hidden="true">4</span><h3 class="step__title">Acompanhe</h3><p>Confira atas, contas e avisos aqui no site.</p></li>
+        </ol>
+
+        <div class="rights reveal">
+          <div class="rights__col">
+            <h3 class="rights__title">Seus direitos</h3>
+            <ul class="checklist">
+              <li>Votar e ser votado(a) nas assembleias</li>
+              <li>Ter acesso a atas e prestação de contas</li>
+              <li>Propor assuntos para a pauta</li>
+              <li>Desligar-se quando quiser</li>
+            </ul>
+          </div>
+          <div class="rights__col">
+            <h3 class="rights__title">Seus deveres</h3>
+            <ul class="checklist">
+              <li>Respeitar o estatuto e as decisões da assembleia</li>
+              <li>Manter seu cadastro atualizado</li>
+              <li>Contribuir conforme definido em assembleia <span class="tag tag--pending" data-review-only>[[VALOR_CONTRIBUICAO]]</span></li>
+              <li>Tratar todos com respeito</li>
+            </ul>
+          </div>
+          <p class="rights__note">Lista resumida. O texto que vale é o do estatuto. <span class="tag tag--review tag--on-dark" data-review-only>revisar com o estatuto</span></p>
+        </div>
+
+        <div class="cta-band reveal">
+          <a class="btn btn--accent btn--lg" href="#" data-join-link>
+            Quero me associar
+            <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg>
+          </a>
+          <p class="cta-band__hint" data-join-hint></p>
+        </div>
+      </section>
+
+      <!-- ======================== 07 GUIA DO MORADOR ======================== -->
+      <section class="chapter" id="guia" aria-labelledby="guia-title">
+        <header class="chapter__head reveal">
+          <span class="chapter__num" aria-hidden="true">07</span>
+          <div>
+            <p class="eyebrow">Guia do morador</p>
+            <h2 class="chapter__title" id="guia-title">Entenda como tudo funciona</h2>
+            <p class="chapter__lead">Explicações rápidas, sem juridiquês.</p>
+          </div>
+        </header>
+        <div class="accordion" data-guide></div>
+        <p class="note">
+          <svg class="icon icon--sm" aria-hidden="true"><use href="#i-info"/></svg>
+          Orientação geral, que não substitui consulta jurídica. Em caso de dúvida, vale o que está no estatuto da AMARAV.
+        </p>
+      </section>
+
+      <!-- ======================== 08 FAQ ======================== -->
+      <section class="chapter" id="faq" aria-labelledby="faq-title">
+        <header class="chapter__head reveal">
+          <span class="chapter__num" aria-hidden="true">08</span>
+          <div>
+            <p class="eyebrow">Perguntas frequentes</p>
+            <h2 class="chapter__title" id="faq-title">Dúvidas comuns dos moradores</h2>
+          </div>
+        </header>
+        <div class="accordion" data-faq></div>
+      </section>
+
+      <!-- ======================== 09 CONTATO ======================== -->
+      <section class="chapter" id="contato" aria-labelledby="contato-title">
+        <header class="chapter__head reveal">
+          <span class="chapter__num" aria-hidden="true">09</span>
+          <div>
+            <p class="eyebrow">Contato</p>
+            <h2 class="chapter__title" id="contato-title">Fale com a AMARAV</h2>
+            <p class="chapter__lead">Dúvidas, sugestões ou pedidos: escolha o canal mais fácil para você.</p>
+          </div>
+        </header>
+
+        <div class="contact">
+          <div class="contact__channels">
+            <ul class="channels" data-channels></ul>
+            <div class="map" data-map>
+              <div class="map__ph">
+                <svg class="icon icon--lg" aria-hidden="true"><use href="#i-map-pin"/></svg>
+                <p class="map__text" data-map-text>O mapa só é carregado se você pedir, para economizar seus dados.</p>
+                <button class="btn btn--secondary btn--sm" type="button" data-map-load>Mostrar mapa</button>
+              </div>
+            </div>
+          </div>
+
+          <form class="form" data-form novalidate aria-labelledby="form-title">
+            <h3 class="form__title" id="form-title">Envie uma mensagem</h3>
+            <p class="form__hint">Campos com <span aria-hidden="true">*</span><span class="sr-only">asterisco</span> são obrigatórios.</p>
+
+            <div class="field">
+              <label class="field__label" for="f-nome">Seu nome <span aria-hidden="true">*</span></label>
+              <input class="field__input" id="f-nome" name="nome" type="text" autocomplete="name" required aria-describedby="f-nome-err">
+              <p class="field__error" id="f-nome-err" data-error></p>
+            </div>
+
+            <div class="field">
+              <label class="field__label" for="f-unidade">Bloco e apartamento</label>
+              <input class="field__input" id="f-unidade" name="unidade" type="text" placeholder="Ex.: Bloco B, ap. 302" aria-describedby="f-unidade-help">
+              <p class="field__help" id="f-unidade-help">Opcional. Ajuda a gente a localizar sua demanda.</p>
+            </div>
+
+            <div class="field">
+              <label class="field__label" for="f-contato">E-mail ou telefone para resposta <span aria-hidden="true">*</span></label>
+              <input class="field__input" id="f-contato" name="contato" type="text" autocomplete="email" required aria-describedby="f-contato-err">
+              <p class="field__error" id="f-contato-err" data-error></p>
+            </div>
+
+            <div class="field">
+              <label class="field__label" for="f-assunto">Assunto <span aria-hidden="true">*</span></label>
+              <select class="field__input" id="f-assunto" name="assunto" required aria-describedby="f-assunto-err">
+                <option value="">Escolha uma opção</option>
+                <option>Quero me associar</option>
+                <option>Sugestão</option>
+                <option>Pedido ou reclamação</option>
+                <option>Dúvida sobre documentos ou contas</option>
+                <option>Outro assunto</option>
+              </select>
+              <p class="field__error" id="f-assunto-err" data-error></p>
+            </div>
+
+            <div class="field">
+              <label class="field__label" for="f-msg">Mensagem <span aria-hidden="true">*</span></label>
+              <textarea class="field__input" id="f-msg" name="mensagem" rows="5" required minlength="10" maxlength="1500" aria-describedby="f-msg-err f-msg-count"></textarea>
+              <p class="field__help field__help--right" id="f-msg-count" data-count>0 de 1500 caracteres</p>
+              <p class="field__error" id="f-msg-err" data-error></p>
+            </div>
+
+            <div class="field field--check">
+              <input class="check" id="f-lgpd" name="consentimento" type="checkbox" required aria-describedby="f-lgpd-err">
+              <label for="f-lgpd">Autorizo a AMARAV a usar estes dados apenas para responder minha mensagem, conforme a <a href="privacidade.html">Política de Privacidade</a>. <span aria-hidden="true">*</span></label>
+              <p class="field__error" id="f-lgpd-err" data-error></p>
+            </div>
+
+            <!-- Armadilha anti-spam: humanos não veem este campo -->
+            <div class="hp" aria-hidden="true"><label>Não preencha<input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
+
+            <button class="btn btn--primary btn--block btn--lg" type="submit" data-submit>
+              <span class="btn__label">Enviar mensagem</span>
+              <svg class="icon icon--spin" aria-hidden="true"><use href="#i-loader"/></svg>
+            </button>
+            <div class="form__status" role="status" aria-live="polite" data-form-status></div>
+          </form>
+        </div>
+      </section>
+    </div>
+  </div>
+</main>
+
+<!-- ======================== RODAPÉ ======================== -->
+<footer class="site-footer" data-footer>
+  <div class="container footer__grid">
+    <div class="footer__brand">
+      <a class="brand brand--light" href="#inicio" aria-label="AMARAV, voltar ao início">
+        <svg class="brand__mark" width="40" height="40" aria-hidden="true"><use href="#logo-mark"/></svg>
+        <span class="brand__text"><span class="brand__name">AMARAV</span><span class="brand__sub">Residencial Atlântica Ville</span></span>
+      </a>
+      <p class="footer__legal">Associação de Moradores e Amigos do Residencial Atlântica Ville<br>CNPJ 51.076.186/0001-01 · Sede: Vitória (ES)</p>
+    </div>
+    <nav class="footer__col" aria-label="Links rápidos">
+      <h2 class="footer__title">Navegação</h2>
+      <ul class="footer__links">
+        <li><a href="#quem-somos">Quem somos</a></li>
+        <li><a href="#transparencia">Transparência</a></li>
+        <li><a href="#agenda">Agenda e avisos</a></li>
+        <li><a href="#faq">Perguntas frequentes</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+    <div class="footer__col">
+      <h2 class="footer__title">Acompanhe</h2>
+      <ul class="footer__links" data-social></ul>
+    </div>
+    <div class="footer__col">
+      <h2 class="footer__title">Privacidade</h2>
+      <ul class="footer__links">
+        <li><a href="privacidade.html">Política de Privacidade (LGPD)</a></li>
+      </ul>
+      <p class="footer__small">Este site não usa cookies nem ferramentas de rastreamento.</p>
+    </div>
+  </div>
+  <div class="container footer__bottom">
+    <p>© 2026 AMARAV – Todos os direitos reservados.</p>
+    <a class="btn btn--ghost-light btn--sm" href="#inicio">
+      <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow-up"/></svg>
+      Voltar ao topo
+    </a>
+  </div>
+</footer>
+
+<!-- Botão flutuante de WhatsApp (some perto do formulário e do rodapé) -->
+<a class="wa-float" href="#contato" data-wa-float aria-label="Falar com a AMARAV pelo WhatsApp">
+  <svg class="icon" aria-hidden="true"><use href="#i-message"/></svg>
+  <span class="wa-float__label">WhatsApp</span>
+</a>
+
+</body>
+</html>
